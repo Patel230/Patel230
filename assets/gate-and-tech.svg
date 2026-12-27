@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" fill="none" role="img" aria-labelledby="name desc">
+<title id="name">GATE And Tech</title><desc id="desc">Study computer science with past GATE questions.</desc>
+<defs><radialGradient id="glow" cx=".82" cy=".5" r=".52"><stop stop-color="#74d4f9" stop-opacity=".105"/><stop offset="1" stop-color="#74d4f9" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".95" fill="#74d4f9" opacity=".17"/></pattern>
+<style>text{font-family:Arial,Helvetica,sans-serif}.flow{stroke-dasharray:17 320;animation:travel 4s linear infinite}.late{animation-delay:-2s}.blink{animation:blink 2.8s ease-in-out infinite}@keyframes travel{to{stroke-dashoffset:-337}}@keyframes blink{0%,100%{opacity:1}50%{opacity:.38}}@media(prefers-reduced-motion:reduce){.flow,.blink{animation:none}}</style></defs>
+<rect x="1" y="1" width="538" height="228" rx="16" fill="#0d1826" stroke="#243445" stroke-width="2"/>
+<rect width="540" height="230" rx="16" fill="url(#glow)"/><rect x="326" y="14" width="200" height="202" rx="14" fill="url(#dot)"/>
+<text x="26" y="65" font-size="42" font-weight="700" fill="#74d4f9" letter-spacing="-1.9">GATE And Tech</text>
+<text fill="#e1eaf5" font-size="24" x="27" y="115">Study computer science<tspan x="27" dy="31">with past GATE questions.</tspan></text>
+<circle cx="33" cy="193" r="5" fill="#74d4f9"/><text x="49" y="200" font-size="19" fill="#bdd0e3" style="font-family:Consolas,'Liberation Mono',monospace">Education</text>
+<g transform="translate(355 44)" stroke="#74d4f9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path fill="#162839" d="M7 24Q43 12 76 35Q109 12 145 24V116Q108 103 76 126Q44 103 7 116Z"/><path d="M76 35V126M21 45Q41 39 61 51M21 60Q41 54 61 66M21 75Q41 69 51 78M92 92H130M93 77L103 62 112 70 129 44" /><circle class="blink" cx="129" cy="44" r="5" fill="#74d4f9"/></g>
+</svg>
