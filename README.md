@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/lakshman-dark.svg">
-  <img src="assets/lakshman-light.svg" width="100%" alt="Lakshman Patel — I build tools for coding agents in Python, Go, Rust and Blood.">
+  <img src="assets/lakshman-light.svg" width="100%" alt="Lakshman Patel — I build tools for humans and agents! Python, Go, Rust and Blood.">
 </picture>
 
 I’m an AI/ML engineer at [OmniNode](https://github.com/OmniNode-ai), where I work on the ONEX CLI and dashboard. I founded [GrayCodeAI](https://graycodeai.com/) and [GATE And Tech](https://gateandtech.in/).
