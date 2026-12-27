@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" fill="none" role="img" aria-labelledby="name desc">
+<title id="name">Blood</title><desc id="desc">I’m rewriting Vaultly in Blood.</desc>
+<defs><radialGradient id="glow" cx=".82" cy=".5" r=".52"><stop stop-color="#ff8795" stop-opacity=".105"/><stop offset="1" stop-color="#ff8795" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".95" fill="#ff8795" opacity=".17"/></pattern>
+<style>text{font-family:Arial,Helvetica,sans-serif}.flow{stroke-dasharray:17 320;animation:travel 4s linear infinite}.late{animation-delay:-2s}.blink{animation:blink 2.8s ease-in-out infinite}@keyframes travel{to{stroke-dashoffset:-337}}@keyframes blink{0%,100%{opacity:1}50%{opacity:.38}}@media(prefers-reduced-motion:reduce){.flow,.blink{animation:none}}</style></defs>
+<rect x="1" y="1" width="538" height="228" rx="16" fill="#0d1826" stroke="#243445" stroke-width="2"/>
+<rect width="540" height="230" rx="16" fill="url(#glow)"/><rect x="326" y="14" width="200" height="202" rx="14" fill="url(#dot)"/>
+<text x="26" y="65" font-size="49" font-weight="700" fill="#ff8795" letter-spacing="-1.9">Blood</text>
+<text fill="#e1eaf5" font-size="24" x="27" y="115">I’m rewriting Vaultly<tspan x="27" dy="31">in Blood.</tspan></text>
+<circle cx="33" cy="193" r="5" fill="#ff8795"/><text x="49" y="200" font-size="19" fill="#bdd0e3" style="font-family:Consolas,'Liberation Mono',monospace">Language experiment</text>
+<g transform="translate(355 44)" stroke="#ff8795" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M76 3C65 27 29 61 29 88A47 47 0 0 0 123 88C123 61 87 27 76 3Z" fill="#351f30"/><path class="flow" d="M76 3C65 27 29 61 29 88A47 47 0 0 0 123 88C123 61 87 27 76 3Z" stroke="#ffe5eb" stroke-width="4"/><path stroke-width="4" d="M60 73L46 86 60 99M92 73L106 86 92 99"/><path class="blink" stroke-width="4" d="M82 66L70 106"/></g>
+</svg>
