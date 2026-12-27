@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" fill="none" role="img" aria-labelledby="name desc">
+<title id="name">Trace</title><desc id="desc">Find the conversation behind a code change.</desc>
+<defs><radialGradient id="glow" cx=".82" cy=".5" r=".52"><stop stop-color="#ffaf75" stop-opacity=".105"/><stop offset="1" stop-color="#ffaf75" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".95" fill="#ffaf75" opacity=".17"/></pattern>
+<style>text{font-family:Arial,Helvetica,sans-serif}.flow{stroke-dasharray:17 320;animation:travel 4s linear infinite}.late{animation-delay:-2s}.blink{animation:blink 2.8s ease-in-out infinite}@keyframes travel{to{stroke-dashoffset:-337}}@keyframes blink{0%,100%{opacity:1}50%{opacity:.38}}@media(prefers-reduced-motion:reduce){.flow,.blink{animation:none}}</style></defs>
+<rect x="1" y="1" width="538" height="228" rx="16" fill="#0d1826" stroke="#243445" stroke-width="2"/>
+<rect width="540" height="230" rx="16" fill="url(#glow)"/><rect x="326" y="14" width="200" height="202" rx="14" fill="url(#dot)"/>
+<text x="26" y="65" font-size="49" font-weight="700" fill="#ffaf75" letter-spacing="-1.9">Trace</text>
+<text fill="#e1eaf5" font-size="24" x="27" y="115">Find the conversation<tspan x="27" dy="31">behind a code change.</tspan></text>
+<circle cx="33" cy="193" r="5" fill="#ffaf75"/><text x="49" y="200" font-size="19" fill="#bdd0e3" style="font-family:Consolas,'Liberation Mono',monospace">Go</text>
+<g transform="translate(355 44)" stroke="#ffaf75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 110H144M42 110C74 110 59 33 93 33H140" opacity=".65"/><path class="flow" stroke-width="4" d="M12 110H42C74 110 59 33 93 33H140"/><g fill="#111921"><circle cx="12" cy="110" r="8"/><circle cx="46" cy="110" r="8"/><circle cx="96" cy="110" r="8"/><circle cx="140" cy="110" r="8"/><circle cx="91" cy="33" r="8"/><circle cx="140" cy="33" r="8" fill="#ffaf75"/></g><circle class="blink" cx="140" cy="33" r="16"/><path d="M12 18H49V47H32L22 57V47H12Z M22 28H39 M22 36H32"/></g>
+</svg>
