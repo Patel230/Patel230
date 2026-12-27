@@ -67,8 +67,11 @@ def clean(text):
     text = re.sub(r"(?i)^(?:feat|fix|perf|docs|refactor|feature|improvement)(?:\([^)]*\))?!?:\s*", "", text)
     text = re.sub(r"^(?:\[[^\]]{1,32}\]\s*|[A-Z]+-\d+[: ]+)+", "", text)
     text = re.sub(r"\s*\(#\d+\)$", "", text)
+    text = re.sub(r"\s+[—–]\s+", " · ", text)
+    if len(text) > 99:
+        text = re.split(r"[.·] |[!?] ", text, maxsplit=1)[0]
     text = "".join(c for c in text if unicodedata.category(c)[0] not in "CZ" or c == " ")
-    text = re.sub(r"[^\w .,?!'’/+()&:-]", "", text).strip(" .:-")
+    text = re.sub(r"[^\w ·.,?!'’/+()&:-]", "", text).strip(" .:-")
     if len(text) < 8 or NOISE.search(text):
         return ""
     if len(text) > 99:
