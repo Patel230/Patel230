@@ -42,5 +42,5 @@
 <text x="41" y="149" fill="#11273b" font-size="84" font-weight="700" letter-spacing="-4">Lakshman Patel</text>
 <text x="46" y="202" font-size="30" fill="#304e62" letter-spacing="-.6">I build tools for coding agents.</text>
 <path stroke="#304e62" opacity=".32" d="M47 244H519"/>
-<text x="46" y="285" class="mono" fill="#304e62" font-size="20">Python <tspan fill="#ed5728">/</tspan> Go <tspan fill="#ed5728">/</tspan> Rust</text>
+<text x="46" y="285" class="mono" fill="#304e62" font-size="20">Python <tspan fill="#ed5728">/</tspan> Go <tspan fill="#ed5728">/</tspan> Rust <tspan fill="#ed5728">/</tspan> Blood</text>
 </g><rect x="1" y="1" width="1138" height="328" rx="20" stroke="#304e62" stroke-opacity=".22" stroke-width="2"/></svg>
