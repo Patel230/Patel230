@@ -7,6 +7,21 @@ I’m an AI/ML engineer at **OmniNode**, where I work on the ONEX CLI and dashbo
 
 At [RiverRaftLabs](https://riverraftlabs.com/#work), I build [Trace](https://usetrace.si/) to connect a code change to the conversation behind it, and [Vaultly](https://usevaultly.dev/) to let agents deploy projects without seeing your API keys.
 
+### What I’m working on
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://postlysocial.net/"><img src="assets/postly.svg" width="100%" alt="Postly — Write one post and schedule it across platforms."></a>
+<br><sub><a href="https://postlysocial.net/">Visit Postly</a> &nbsp;·&nbsp; <a href="https://postlysocial.net/#how">How it works</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://blood-lang.org/"><img src="assets/blood.svg" width="100%" alt="Blood — I’m rewriting Vaultly in the Blood programming language."></a>
+<br><sub><a href="https://blood-lang.org/">Blood language</a> &nbsp;·&nbsp; <a href="https://x.com/Lakshman2302/status/2137224231230611555">Vaultly rewrite</a></sub>
+</td>
+</tr>
+</table>
+
 ### Tools for coding agents
 
 <table>
@@ -47,7 +62,7 @@ At [RiverRaftLabs](https://riverraftlabs.com/#work), I build [Trace](https://use
 </tr>
 </table>
 
-**More from [RiverRaftLabs](https://riverraftlabs.com/)** &nbsp;·&nbsp; [PostlySocial](https://postlysocial.net/) for publishing &nbsp;·&nbsp; [Duno](https://getduno.com/) for research &nbsp;·&nbsp; [Miles](https://getmiles.io/) for business expenses
+**More from [RiverRaftLabs](https://riverraftlabs.com/)** &nbsp;·&nbsp; [Duno](https://getduno.com/) for research &nbsp;·&nbsp; [Miles](https://getmiles.io/) for business expenses
 
 ---
 
