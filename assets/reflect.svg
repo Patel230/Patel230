@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" fill="none" role="img" aria-labelledby="name desc">
+<title id="name">Reflect</title><desc id="desc">Work with a coding agent in your terminal.</desc>
+<defs><radialGradient id="glow" cx=".82" cy=".5" r=".52"><stop stop-color="#7ce6c4" stop-opacity=".105"/><stop offset="1" stop-color="#7ce6c4" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".95" fill="#7ce6c4" opacity=".17"/></pattern>
+<style>text{font-family:Arial,Helvetica,sans-serif}.flow{stroke-dasharray:17 320;animation:travel 4s linear infinite}.late{animation-delay:-2s}.blink{animation:blink 2.8s ease-in-out infinite}@keyframes travel{to{stroke-dashoffset:-337}}@keyframes blink{0%,100%{opacity:1}50%{opacity:.38}}@media(prefers-reduced-motion:reduce){.flow,.blink{animation:none}}</style></defs>
+<rect x="1" y="1" width="538" height="228" rx="16" fill="#0d1826" stroke="#243445" stroke-width="2"/>
+<rect width="540" height="230" rx="16" fill="url(#glow)"/><rect x="326" y="14" width="200" height="202" rx="14" fill="url(#dot)"/>
+<text x="26" y="65" font-size="49" font-weight="700" fill="#7ce6c4" letter-spacing="-1.9">Reflect</text>
+<text fill="#e1eaf5" font-size="24" x="27" y="115">Work with a coding agent<tspan x="27" dy="31">in your terminal.</tspan></text>
+<circle cx="33" cy="193" r="5" fill="#7ce6c4"/><text x="49" y="200" font-size="19" fill="#bdd0e3" style="font-family:Consolas,'Liberation Mono',monospace">Go</text>
+<g transform="translate(355 44)" stroke="#7ce6c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="13" width="144" height="110" rx="12" fill="#0a141f"/><path d="M4 42H148"/><g stroke="none" fill="#7ce6c4"><circle cx="20" cy="28" r="3.5"/><circle cx="33" cy="28" r="3.5"/><circle cx="46" cy="28" r="3.5"/></g><path stroke-width="5" d="M26 64l15 13-15 13"/><path class="blink" stroke-width="5" d="M53 91h23"/><path opacity=".4" d="M93 65h32M93 78h21M93 91h28"/></g>
+</svg>
