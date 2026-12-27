@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="230" viewBox="0 0 540 230" fill="none" role="img" aria-labelledby="name desc">
+<title id="name">Relay</title><desc id="desc">Route requests to models through one API.</desc>
+<defs><radialGradient id="glow" cx=".82" cy=".5" r=".52"><stop stop-color="#9fbcff" stop-opacity=".105"/><stop offset="1" stop-color="#9fbcff" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".95" fill="#9fbcff" opacity=".17"/></pattern>
+<style>text{font-family:Arial,Helvetica,sans-serif}.flow{stroke-dasharray:17 320;animation:travel 4s linear infinite}.late{animation-delay:-2s}.blink{animation:blink 2.8s ease-in-out infinite}@keyframes travel{to{stroke-dashoffset:-337}}@keyframes blink{0%,100%{opacity:1}50%{opacity:.38}}@media(prefers-reduced-motion:reduce){.flow,.blink{animation:none}}</style></defs>
+<rect x="1" y="1" width="538" height="228" rx="16" fill="#0d1826" stroke="#243445" stroke-width="2"/>
+<rect width="540" height="230" rx="16" fill="url(#glow)"/><rect x="326" y="14" width="200" height="202" rx="14" fill="url(#dot)"/>
+<text x="26" y="65" font-size="49" font-weight="700" fill="#9fbcff" letter-spacing="-1.9">Relay</text>
+<text fill="#e1eaf5" font-size="24" x="27" y="115">Route requests to models<tspan x="27" dy="31">through one API.</tspan></text>
+<circle cx="33" cy="193" r="5" fill="#9fbcff"/><text x="49" y="200" font-size="19" fill="#bdd0e3" style="font-family:Consolas,'Liberation Mono',monospace">Go</text>
+<g transform="translate(355 44)" stroke="#9fbcff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g stroke-opacity=".6"><path d="M14 70H70C90 70 82 19 107 19H129M70 70H129M70 70C90 70 82 121 107 121H129"/></g><path class="flow" stroke-width="4" d="M14 70H70C90 70 82 19 107 19H129"/><path class="flow late" stroke-width="4" d="M14 70H70C90 70 82 121 107 121H129"/><circle cx="12" cy="70" r="8" fill="#101b29"/><path fill="#263d64" d="M61 48L83 70 61 92 39 70Z"/><circle cx="61" cy="70" r="4" fill="#9fbcff"/><rect x="121" y="7" width="27" height="24" rx="5" fill="#18273c"/><rect x="121" y="58" width="27" height="24" rx="5" fill="#18273c"/><rect x="121" y="109" width="27" height="24" rx="5" fill="#18273c"/></g>
+</svg>
