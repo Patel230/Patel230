@@ -9,18 +9,10 @@ At [RiverRaftLabs](https://riverraftlabs.com/#work), I build [Trace](https://use
 
 ### What I’m working on
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://postlysocial.net/"><img src="assets/postly.svg" width="100%" alt="Postly — Write one post and schedule it across platforms."></a>
+<p align="center">
+<a href="https://postlysocial.net/"><img src="assets/postly.svg" width="420" alt="Postly — Write one post and schedule it across platforms."></a>
 <br><sub><a href="https://postlysocial.net/">Visit Postly</a> &nbsp;·&nbsp; <a href="https://postlysocial.net/#how">How it works</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://blood-lang.org/"><img src="assets/blood.svg" width="100%" alt="Blood — I’m rewriting Vaultly in the Blood programming language."></a>
-<br><sub><a href="https://blood-lang.org/">Blood language</a> &nbsp;·&nbsp; <a href="https://x.com/Lakshman2302/status/2137224231230611555">Vaultly rewrite</a></sub>
-</td>
-</tr>
-</table>
+</p>
 
 ### Tools for coding agents
 
