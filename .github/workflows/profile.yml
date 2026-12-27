@@ -41,6 +41,7 @@ jobs:
             python3 scripts/refresh.py
           else
             python3 scripts/refresh.py --preview
+            git push --dry-run origin HEAD:main
           fi
       - name: Publish only a changed README
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.preview)
